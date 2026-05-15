@@ -1,0 +1,343 @@
+{
+  "name": "g030_gpio",
+  "type": "ARM",
+  "dependenceList": [],
+  "srcDirs": [],
+  "virtualFolder": {
+    "name": "<virtual_root>",
+    "files": [],
+    "folders": [
+      {
+        "name": "Application",
+        "files": [],
+        "folders": [
+          {
+            "name": "MDK-ARM",
+            "files": [
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/MDK-ARM/startup_stm32g030xx.s"
+              }
+            ],
+            "folders": []
+          },
+          {
+            "name": "User",
+            "files": [],
+            "folders": [
+              {
+                "name": "Core",
+                "files": [
+                  {
+                    "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Src/main.c"
+                  },
+                  {
+                    "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Src/gpio.c"
+                  },
+                  {
+                    "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Src/usart.c"
+                  },
+                  {
+                    "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Src/stm32g0xx_it.c"
+                  },
+                  {
+                    "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Src/stm32g0xx_hal_msp.c"
+                  }
+                ],
+                "folders": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drivers",
+        "files": [],
+        "folders": [
+          {
+            "name": "STM32G0xx_HAL_Driver",
+            "files": [
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim_ex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart_ex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc_ex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_ll_rcc.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_flash.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_flash_ex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_gpio.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_dma.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_dma_ex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_ll_dma.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr_ex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_cortex.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal.c"
+              },
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_exti.c"
+              }
+            ],
+            "folders": []
+          },
+          {
+            "name": "CMSIS",
+            "files": [
+              {
+                "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Src/system_stm32g0xx.c"
+              }
+            ],
+            "folders": []
+          }
+        ]
+      },
+      {
+        "name": "Hardware",
+        "files": [
+          {
+            "path": "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/hardware/OLED/oled.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "::CMSIS",
+        "files": [],
+        "folders": []
+      }
+    ]
+  },
+  "outDir": "build",
+  "deviceName": null,
+  "packDir": ".pack/Keil/STM32G0xx_DFP.1.3.0",
+  "miscInfo": {
+    "uid": "123c23699a1dddc563d050c8b9176d7f"
+  },
+  "targets": {
+    "g030_gpio": {
+      "excludeList": [],
+      "toolchain": "AC5",
+      "compileConfig": {
+        "cpuType": "Cortex-M0+",
+        "floatingPointHardware": "none",
+        "scatterFilePath": "",
+        "useCustomScatterFile": false,
+        "storageLayout": {
+          "RAM": [
+            {
+              "tag": "RAM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "RAM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "RAM",
+              "id": 3,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "IRAM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x20000000",
+                "size": "0x2000"
+              },
+              "isChecked": true,
+              "noInit": false
+            },
+            {
+              "tag": "IRAM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            }
+          ],
+          "ROM": [
+            {
+              "tag": "ROM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "ROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "ROM",
+              "id": 3,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "IROM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x8000000",
+                "size": "0x8000"
+              },
+              "isChecked": true,
+              "isStartup": true
+            },
+            {
+              "tag": "IROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            }
+          ]
+        },
+        "options": "null"
+      },
+      "uploader": "OpenOCD",
+      "uploadConfig": {
+        "bin": "",
+        "target": "stm32g0x",
+        "interface": "stlink",
+        "baseAddr": "0x08000000"
+      },
+      "uploadConfigMap": {
+        "JLink": {
+          "bin": "",
+          "baseAddr": "",
+          "cpuInfo": {
+            "vendor": "null",
+            "cpuName": "null"
+          },
+          "proType": 1,
+          "speed": 8000,
+          "otherCmds": ""
+        },
+        "STLink": {
+          "bin": "",
+          "proType": "SWD",
+          "resetMode": "default",
+          "runAfterProgram": true,
+          "speed": 4000,
+          "address": "0x8000000",
+          "elFile": "None",
+          "optionBytes": ".eide/g030_gpio.st.option.bytes.ini",
+          "otherCmds": ""
+        }
+      },
+      "custom_dep": {
+        "name": "default",
+        "incList": [
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Core/Inc",
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Inc",
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy",
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/CMSIS/Device/ST/STM32G0xx/Include",
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/Drivers/CMSIS/Include",
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/hardware/OLED",
+          "../../Downloads/g030_remote_lcd12864_v1/g030_remote_lcd12864_v1/MDK-ARM/RTE/_g030_gpio"
+        ],
+        "libList": [],
+        "defineList": [
+          "USE_HAL_DRIVER",
+          "STM32G030xx"
+        ]
+      },
+      "builderOptions": {
+        "AC5": {
+          "version": 4,
+          "beforeBuildTasks": [],
+          "afterBuildTasks": [],
+          "global": {
+            "use-microLIB": true,
+            "output-debug-info": "enable"
+          },
+          "c/cpp-compiler": {
+            "optimization": "level-3",
+            "one-elf-section-per-function": true,
+            "c99-mode": true,
+            "C_FLAGS": "--diag_suppress=1 --diag_suppress=1295",
+            "CXX_FLAGS": "--diag_suppress=1 --diag_suppress=1295",
+            "warnings": "all-warnings"
+          },
+          "asm-compiler": {},
+          "linker": {
+            "output-format": "elf",
+            "xo-base": "",
+            "ro-base": "",
+            "rw-base": ""
+          }
+        }
+      }
+    }
+  },
+  "version": "3.5"
+}
